@@ -1,0 +1,13 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+table {
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    table {
+        font-size: 12px;
+    }
+}
